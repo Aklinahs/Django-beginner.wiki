@@ -34,10 +34,33 @@ activate the environment
 
 **`project-name\Scripts\activate`**
 
-## Install Django
+## Create the django project
+
+### 1.Setup Django
 
 Remember to install Django while you are in the virtual environment!
 
 **`py -m pip install Django`**
+
+### 2. Creating a project
+
+You can change the project name `studybud` if you like.
+
+**`django-admin startproject studybud`**
+
+### 3. Run django server
+
+Change into the outer “studybud” directory
+
+**`cd studybud`**
+
+Run the following commands:
+
+**`python manage.py runserver`**
+
+
+
+
+
 
 
