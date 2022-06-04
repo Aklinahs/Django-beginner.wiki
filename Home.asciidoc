@@ -61,7 +61,7 @@ Run the following commands:
 Now that the server’s running, 
 visit http://127.0.0.1:8000/ with your web browser. You’ll see a “Congratulations!” page, with a rocket taking off. It worked!
 
-![This is an image](https://myoctocat.com/assets/images/base-octocat.svg)
+image::https://drive.google.com/file/d/1cFS9dxj-A8VqP6wnZ4Vfa-cXmxDEdJ5O/view?usp=sharing[Django runserver]
 
 Now that your environment – a “project” – is set up, you’re set to start doing work.
 
