@@ -1,6 +1,6 @@
 Welcome to the Django-beginner wiki!
 
-## install Python on your machine.
+## Install Python on your machine.
 1. go to https://www.python.org/downloads/. 
 1. Download the executable installer and run it. 
 1. Check the boxes next to “Install launcher for all users (recommended)” 
@@ -34,8 +34,10 @@ activate the environment
 
 **`project-name\Scripts\activate`**
 
-## Install Django ##
+## Install Django
 
+Remember to install Django while you are in the virtual environment!
 
+**`py -m pip install Django`**
 
 
