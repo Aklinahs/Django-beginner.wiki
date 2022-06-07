@@ -25,14 +25,6 @@ after creating the coustom user model, we have to tell django to use this model 
 
 ![image](https://user-images.githubusercontent.com/33391568/172295336-5ccc5cf3-94c7-45ae-afd7-ebb682e1ffa8.png)
 
-this should be done ideally in the beginning of a project and with an extra care. It will change the whole database schema. 
-
-lets add new fields as we need.
-
-So the usermodel looks like this (comment out avatar field for later complete)
-
-![image](https://user-images.githubusercontent.com/33391568/172309481-3540132a-a652-4b86-ad92-a8fa90f7606d.png)\
-
 To create new migrations of the user model ,
 in command prompt change directory to the studybud and, activate the virtual environment. Then type and enter
 **`python manage.py makemigrations`** command
@@ -50,4 +42,20 @@ after creating a data model, we can inspect it using django admin pannel. to do 
 
 now enter preferred username, email and password.
 
+
+
+this should be done ideally in the beginning of a project and with an extra care. It will change the whole database schema. 
+
+lets add new fields as we need.
+
+So the usermodel looks like this (comment out avatar field for later complete)
+
+![image](https://user-images.githubusercontent.com/33391568/172309481-3540132a-a652-4b86-ad92-a8fa90f7606d.png)\
+
+To create new migrations of the user model ,
+in command prompt change directory to the studybud and, activate the virtual environment. Then type and enter
+**`python manage.py makemigrations`** command
+
+Then apply the migrations using
+**`python manage.py migrate`** command
 
