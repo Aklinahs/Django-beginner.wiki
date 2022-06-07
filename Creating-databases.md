@@ -42,8 +42,6 @@ after creating a data model, we can inspect it using django admin pannel. to do 
 
 now enter preferred username, email and password.
 
-
-
 this should be done ideally in the beginning of a project and with an extra care. It will change the whole database schema. 
 
 lets add new fields as we need.
@@ -59,3 +57,4 @@ in command prompt change directory to the studybud and, activate the virtual env
 Then apply the migrations using
 **`python manage.py migrate`** command
 
+now you can open your web browser and go to the `` and login using your email and password
