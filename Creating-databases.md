@@ -57,4 +57,4 @@ in command prompt change directory to the studybud and, activate the virtual env
 Then apply the migrations using
 **`python manage.py migrate`** command
 
-now you can open your web browser and go to the `` and login using your email and password
+now you can open your web browser and go to the `[http://127.0.0.1:8000/admin/](http://127.0.0.1:8000/admin)` and login using your email and password
