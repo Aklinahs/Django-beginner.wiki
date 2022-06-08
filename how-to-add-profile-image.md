@@ -14,11 +14,26 @@ to set default image , we have to specify the link to our default image. the bes
 
 add preferred default avatar image here.
 
-now we have to inform settings,py that our media files are at this folder. To do so open settings.py and following lines to the file.
+now we have to inform settings.py that our media files are at this folder.
 
-**`STATICFILES_DIRS = [`**
-    **`BASE_DIR / 'static'`**
-**`]`**
+to save user uploaded content, we have to make a new folder inside the inside folder, lets name it as images and specify the path in settings.py, to do so add the following line
+
+**`MEDIA_ROOT = BASE_DIR / 'statics/images'`**
+
+next we have to specify the media URL to those images, so add following tine to the settings.py
+
+**`MEDIA_URL = '/images/'`**
+
+MEDIA_ROOT is for server path to store files in the computer.
+MEDIA_URL is the reference URL for browser to access the files over Http.
+
+We also need to configure the root directories' urls.py file
+
+_`from django.conf import settings`_
+_`from django.conf.urls.static import static`_
+_`urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)`_
+
+Now we can again run the migrations
 
 
 
