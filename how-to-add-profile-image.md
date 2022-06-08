@@ -30,10 +30,16 @@ MEDIA_URL is the reference URL for browser to access the files over Http.
 We also need to configure the root directories' urls.py file
 
 _`from django.conf import settings`_
+
 _`from django.conf.urls.static import static`_
+
 _`urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)`_
 
-Now we can again run the migrations
+To create new migrations of the user model , in command prompt change directory to the studybud and, activate the virtual environment. Then type and enter 
+**`python manage.py makemigrations`** command
+
+Then apply the migrations using 
+**`python manage.py migrate`** command
 
 
 
